@@ -1,32 +1,32 @@
 {
   "sourceName": "AI HOT",
   "sourceUrl": "https://aihot.virxact.com",
-  "generatedAt": "2026-11-28T07:08:53.483Z",
+  "generatedAt": "2026-11-29T06:40:50.168Z",
   "mode": "hot-topics",
   "items": [
     {
       "id": "wxkw4txq9hmpj95l0vlpqt7sn",
-      "title": "OpenAI反诉苹果窃取商业机密并胁迫供应商",
+      "title": "OpenAI反诉苹果窃密并施压供应商",
       "url": "https://x.com/rohanpaul_ai/status/2126428722907812197",
       "aihotUrl": "https://aihot.news/items/wxkw4txq9hmpj95l0vlpqt7sn",
       "summary": "AI HOT 暂未提供这条热点的摘要。",
-      "latestAt": "2026-11-27T21:31:29.000Z"
+      "latestAt": "2026-11-28T17:46:47.000Z"
     },
     {
-      "id": "rlt60gq96bl1cf5b88o8rbj30",
-      "title": "Nvidia 暂停向东南亚四国发运服务器",
-      "url": "https://x.com/rohanpaul_ai/status/2125847124600656142",
-      "aihotUrl": "https://aihot.news/items/rlt60gq96bl1cf5b88o8rbj30",
-      "summary": "据 FT 报道，Nvidia 已通知 Dell、Supermicro 等制造伙伴停止向马来西亚、新加坡、泰国和印尼发运服务器，原因是美国要求这些国家及巴西的先进 AI 芯片需申请许可。此前中国 AI 实验室通过当地云厂商租用 Nvidia 算力绕开直接出口禁令，云厂商现有 90 天证明无受限用户但缺乏申请指引；Nvidia 2025 年经新加坡部门入账 $104B，同比增长 72%。",
-      "latestAt": "2026-11-27T07:07:27.000Z"
-    },
-    {
-      "id": "reedvq9m1fb7xktmvk0dnqqpk",
-      "title": "OpenAI修复GPT-6.2计费错误并补偿用户",
-      "url": "https://x.com/thsottiaux/status/2125784147889393806",
-      "aihotUrl": "https://aihot.news/items/reedvq9m1fb7xktmvk0dnqqpk",
+      "id": "ucmxksp2vlzo3c4i307lmp5hz",
+      "title": "Epic CEO 批 Claude 误判研究为蒸馏，Anthropic 回应",
+      "url": "https://www.ithome.com/1/034/067.htm",
+      "aihotUrl": "https://aihot.news/items/ucmxksp2vlzo3c4i307lmp5hz",
       "summary": "AI HOT 暂未提供这条热点的摘要。",
-      "latestAt": "2026-11-26T17:28:56.000Z"
+      "latestAt": "2026-11-29T02:19:40.183Z"
+    },
+    {
+      "id": "zpsmo86xrb9gwjcei9vludb35",
+      "title": "马斯克称谷歌有意扩大租用SpaceX算力",
+      "url": "https://x.com/rohanpaul_ai/status/2126719071375003999",
+      "aihotUrl": "https://aihot.news/items/zpsmo86xrb9gwjcei9vludb35",
+      "summary": "AI HOT 暂未提供这条热点的摘要。",
+      "latestAt": "2026-11-28T16:45:13.000Z"
     },
     {
       "id": "xm92utwg1pnubws7t5hmdpwqz",
@@ -37,12 +37,12 @@
       "latestAt": "2026-11-27T18:48:45.000Z"
     },
     {
-      "id": "srpo49fnds5wrj0b8csrot4ve",
-      "title": "SAP拟AI重组裁员至少1万人，德国岗位保障至2028年",
-      "url": "https://x.com/rohanpaul_ai/status/2126041605144739986",
-      "aihotUrl": "https://aihot.news/items/srpo49fnds5wrj0b8csrot4ve",
+      "id": "ktpcl236ecuwcfuwi9zjuk1k4",
+      "title": "冯骥发长文：AI或已逐渐控制世界",
+      "url": "https://www.ithome.com/1/034/049.htm",
+      "aihotUrl": "https://aihot.news/items/ktpcl236ecuwcfuwi9zjuk1k4",
       "summary": "AI HOT 暂未提供这条热点的摘要。",
-      "latestAt": "2026-11-27T14:57:25.000Z"
+      "latestAt": "2026-11-29T00:38:02.340Z"
     }
   ]
 }
